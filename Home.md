@@ -5,6 +5,7 @@ Explicación y seguimiento de código
 # Base de datos y uso de estructura de datos
 
 <img width="501" height="450" alt="Screenshot 2025-08-18 at 12 51 42 PM" src="https://github.com/user-attachments/assets/b555ab89-d4cd-4972-9c80-67ea2c137778" />
+
 Por medio del uso de listas creamos una mini base de datos en un archivo externo paras poder permitirnos que nuestro código principal se vea más limpio. 
 En este bloque de codigo podemos encontrar listas anidadas con la infromación restaurante-plato-precio, caracteristicas escenciales al momento de tomar la desición de que alimento consumir (factores de elección). Este primer bloque de codigo representa la parte vital de nuestro archivo main ya que en este guardamos toda la infromación relacionada a los restaurantes de la universidad. Este metodo nos permite tener expanción a futuro ya que actualmente contamos con platos seleccionados para la esta primera entrega del proyecto, representando las bases pero también un testeo del funcionamiento y lo que puede llegar a ser el programa.
 
