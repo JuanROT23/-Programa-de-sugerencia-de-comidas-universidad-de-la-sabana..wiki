@@ -20,11 +20,14 @@ Como podemos observar, nuestra base de datos cambió bastante y optamos también
 
 # Método para normalizar texto
 
+<img width="708" height="108" alt="Screenshot 2025-09-30 at 2 55 53 PM" src="https://github.com/user-attachments/assets/72dc0374-b8d9-4a41-83ff-6610c7ab9b2a" />
+
 Para comenzar con la explicación de este texto, me gustaría recordar la librería que importamos llamada unicodedata.
 
 En primer lugar, podemos evidenciar una línea de código que, aunque al inicio puede parecer compleja de entender, resulta muy valiosa al momento de generar un sistema de recomendaciones. En esta línea se declara la variable texto, proporcionada por el usuario. Lo que hace es descomponer las palabras en caracteres individuales. Por ejemplo, si el usuario escribe “comida”, esta se transforma en “c”, “o”, “m”, “i”, “d”, “a”. De esta manera, cuando el programa se enfrenta a caracteres especiales, como una tilde o la letra “Ñ”, los separa en la letra base y el símbolo correspondiente.
 
 Posteriormente, encontramos otra línea de código que realiza varias operaciones, por lo que conviene desglosarla. Primero, el for recorre cada carácter del texto previamente descompuesto. Luego, el condicional verifica si el carácter es una tilde o un acento. En caso de serlo, el programa lo elimina. Esto se logra gracias a la cadena "Mn", que pertenece a la librería unicodedata y permite identificar este tipo de caracteres especiales. Cabe resaltar que "Mn" hace parte de una familia de categorías, como "Nd", "Ll", entre otras, que cumplen diferentes funciones de clasificación. Finalmente, el método join se encarga de unir todos los caracteres que pasaron el filtro, y ese es el resultado que retorna la función.
+
 # Método para procesar la base de datos
 
 <img width="1005" height="573" alt="Screenshot 2025-09-29 at 6 55 07 PM" src="https://github.com/user-attachments/assets/7bbdaf17-2343-4794-a3ce-69d56f64e10e" />
